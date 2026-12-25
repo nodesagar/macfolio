@@ -5,6 +5,7 @@ import { useGSAP } from "@gsap/react";
 import { Draggable } from "gsap/Draggable";
 import useWindowStore from "#store/window";
 import useLocationStore from "../store/location.js";
+import FolderIcon from "./FolderIcon.jsx";
 import { pressable } from "../utils/pressable.js";
 
 const projects = (locations.work.children ?? []).filter((p) => !p.hideFromDesktop);
@@ -34,7 +35,7 @@ const Home = () => {
                         className={clsx("group folder", project.windowPosition)}
                         {...pressable(() => handleOpenProjectFinder(project))}
                     >
-                        <img src={project.icon} alt={project.name} className="sm:w-18" />
+                        <FolderIcon project={project} className="w-14 sm:w-20" />
                         <p>{project.name}</p>
                     </li>
                 ))}

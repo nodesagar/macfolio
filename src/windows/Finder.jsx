@@ -1,5 +1,6 @@
 import React from "react";
 import WindowControls from "#components/WindowControls.jsx";
+import FolderIcon from "#components/FolderIcon.jsx";
 import { Search, ChevronLeft, ChevronRight } from "lucide-react";
 import windowWrapper from "../hoc/WindowWrapper.jsx";
 import { locations, myProjects, freelanceProjects } from "#constants";
@@ -116,7 +117,11 @@ const Finder = () => {
                   className={item.position}
                   {...pressable((e) => { e.stopPropagation(); openItem(item); })}
                 >
-                  <img src={item.icon} alt={item.name} />
+                  {item.kind === "folder" ? (
+                    <FolderIcon project={item} className="w-10 sm:w-20" />
+                  ) : (
+                    <img src={item.icon} alt={item.name} />
+                  )}
                   <p>{item.name}</p>
                 </li>
               ))}

@@ -238,7 +238,8 @@ const WORK_LOCATION = {
     {
       id: 10,
       name: "ownURgrowth",
-      icon: "/images/folder.png",
+      icon: "/images/folders/ownurgrowth.webp",
+      tint: "#5a9cff",
       kind: "folder",
       category: "freelance",
       position: "top-10 left-5",
@@ -289,7 +290,8 @@ const WORK_LOCATION = {
     {
       id: 11,
       name: "PostHeap",
-      icon: "/images/folder.png",
+      icon: "/images/folders/postheap.webp",
+      tint: "#ff8577",
       kind: "folder",
       position: "top-10 left-56",
       windowPosition: "top-[18vh] left-5",
@@ -331,7 +333,8 @@ const WORK_LOCATION = {
     {
       id: 12,
       name: "Eterna",
-      icon: "/images/folder.png",
+      icon: "/images/folders/eterna.webp",
+      tint: "#ffc845",
       kind: "folder",
       position: "top-10 left-[28rem]",
       windowPosition: "top-[31vh] left-5",
@@ -372,7 +375,8 @@ const WORK_LOCATION = {
     {
       id: 13,
       name: "Petalnotes",
-      icon: "/images/petalnotes/folder.png",
+      icon: "/images/folders/petalnotes.webp",
+      tint: "#45bdb5",
       kind: "folder",
       position: "top-48 left-5",
       windowPosition: "top-[44vh] left-5",
@@ -551,7 +555,8 @@ const TRASH_LOCATION = {
     {
       id: 5,
       name: "Build3X Cohort Website",
-      icon: "/images/folder.png",
+      icon: "/images/folders/build3x.webp",
+      tint: "#ff9f4a",
       kind: "folder",
       category: "freelance",
       hideFromDesktop: true,
@@ -604,7 +609,8 @@ const TRASH_LOCATION = {
     {
       id: 8,
       name: "ParseCal",
-      icon: "/images/folder.png",
+      icon: "/images/folders/parsecal.webp",
+      tint: "#58c1f5",
       kind: "folder",
       hideFromDesktop: true,
       position: "top-10 left-56",
@@ -647,7 +653,8 @@ const TRASH_LOCATION = {
     {
       id: 9,
       name: "Intab",
-      icon: "/images/folder.png",
+      icon: "/images/folders/intab.webp",
+      tint: "#a78bfa",
       kind: "folder",
       hideFromDesktop: true,
       position: "top-10 left-[28rem]",
