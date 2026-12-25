@@ -115,6 +115,7 @@ const Finder = () => {
                 <li
                   key={item.id}
                   className={item.position}
+                  data-type={item.fileType}
                   {...pressable((e) => { e.stopPropagation(); openItem(item); })}
                 >
                   {item.kind === "folder" ? (

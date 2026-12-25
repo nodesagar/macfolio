@@ -556,3 +556,26 @@ li:is(:hover, :focus-visible) > .folder-icon > img {
     transition: none;
   }
 }
+
+/* Finder cursors: a small object that hints at what opening the item does.
+   The numbers are the hotspot: the tip of the plane, the lens of the
+   flashlight, the middle of the others. The plain keyword is the fallback. */
+#finder .content li {
+  cursor: pointer;
+  cursor: image-set(url("/images/cursors/flashlight.png") 1x, url("/images/cursors/flashlight@2x.png") 2x) 8 11, pointer;
+}
+
+#finder .content li:is([data-type="txt"], [data-type="pdf"]) {
+  cursor: text;
+  cursor: image-set(url("/images/cursors/glasses.png") 1x, url("/images/cursors/glasses@2x.png") 2x) 26 13, text;
+}
+
+#finder .content li[data-type="url"] {
+  cursor: pointer;
+  cursor: image-set(url("/images/cursors/plane.png") 1x, url("/images/cursors/plane@2x.png") 2x) 2 2, pointer;
+}
+
+#finder .content li[data-type="img"] {
+  cursor: zoom-in;
+  cursor: image-set(url("/images/cursors/camera.png") 1x, url("/images/cursors/camera@2x.png") 2x) 21 21, zoom-in;
+}
