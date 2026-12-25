@@ -34,7 +34,7 @@ const Home = () => {
                         className={clsx("group folder", project.windowPosition)}
                         {...pressable(() => handleOpenProjectFinder(project))}
                     >
-                        <img src="/images/folder.png" alt={project.name} />
+                        <img src={project.icon} alt={project.name} className="sm:w-18" />
                         <p>{project.name}</p>
                     </li>
                 ))}
