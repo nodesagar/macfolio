@@ -500,3 +500,59 @@ body {
     }
   }
 }
+
+/* Project folder: back panel, front panel, then the project's object on top.
+   Unlayered so it wins over the #home and #finder img rules. */
+.folder-icon {
+  position: relative;
+  isolation: isolate;
+  display: block;
+  flex-shrink: 0;
+  aspect-ratio: 144 / 136;
+  filter: drop-shadow(0 1px 2px rgb(15 30 50 / 0.28));
+}
+
+.folder-icon::before,
+.folder-icon::after {
+  content: "";
+  position: absolute;
+}
+
+.folder-icon::before {
+  inset: 13% 7% 8%;
+  border-radius: 12% / 13%;
+  background: oklch(from var(--tint) calc(l - 0.08) calc(c + 0.03) calc(h - 6));
+}
+
+.folder-icon::after {
+  inset: 0;
+  background:
+    url("/images/folders/folder-front.svg") center / 100% 100% no-repeat,
+    linear-gradient(color-mix(in oklab, var(--tint) 74%, #fff) 25%, var(--tint));
+  -webkit-mask: url("/images/folders/folder-mask.svg") center / 100% 100% no-repeat;
+  mask: url("/images/folders/folder-mask.svg") center / 100% 100% no-repeat;
+}
+
+.folder-icon > img {
+  position: absolute;
+  z-index: 1;
+  left: 26.5%;
+  top: 44%;
+  width: 47%;
+  height: auto;
+  padding: 0;
+  background: none;
+  scale: none;
+  filter: drop-shadow(0 1px 1.5px rgb(15 30 50 / 0.35));
+  transition: scale 0.2s ease-out;
+}
+
+li:is(:hover, :focus-visible) > .folder-icon > img {
+  scale: 1.08;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .folder-icon > img {
+    transition: none;
+  }
+}
